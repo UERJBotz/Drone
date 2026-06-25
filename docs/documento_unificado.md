@@ -1,5 +1,5 @@
 # Plano de Desenvolvimento - Drone UERJBotz
-**Data:** Reunião XX-XX-2026  
+**Data:** Reunião 25-06-2026  
 **Líderes:** Marcos Mendonça | Humberto Pellegrino  
 **Orientadores:** Prof. Guilherme Abelha | Prof. Téo Revoredo
 
@@ -11,14 +11,14 @@
 
 **Simulador:** *Gazebo*
 
-**Pauta:**
-- Organização da Equipe Ativa
-- Tarefas
-- Reuniões Periódicas
-- Apoio Externo da UERJSats 
-- Consolidação do Plano de Desenvolvimento
-- Prazos
-- Recursos 
+**Estrutura:**
+- Organização da Equipe Ativa -> ✅
+- Tarefas -> *Unificadas*
+- Reuniões Periódicas -> *Quinzenal*
+- Testar o Drone (Fonseca Telles + Quadra) -> ✅
+- Consolidação do Plano de Desenvolvimento -> ✅
+- Prazos -> *Não marcados*
+- Recursos -> *Controlados* 
 ---
 
 ## 📋 Resumo Executivo
@@ -34,7 +34,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 **Objetivo:** Drone 100% funcional em RC + hardware eletrônico pronto para Fase 2
 
 ### Eletrônica
-**Responsáveis:** Humberto 
+**Responsáveis:** Humberto | Wel | Aspira 
 
 #### ✅ Tarefa 1.1 - Calibração completa do Pixhawk
 - **O quê:** Verificar e confirmar calibração do acelerômetro, giroscópio e bússola
@@ -71,7 +71,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Mecânica
-**Responsáveis:** Ângelo / Luiz
+**Responsáveis:** Ângelo | Matheus
 
 #### ✅ Tarefa 1.4 - Análise estrutural completa
 - **O quê:** Inspeção e definição final do layout
@@ -79,8 +79,8 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
   - **Câmeras:** 1 (downward-facing + gimbal (suporte rotativo)) ou 2 (downward + forward)?
     - 1 câmera = mais leve, modular
     - 2 câmeras = detecção simultanea de QR Codes + obstáculos
-  - **Sistema do gancho:** Precisão de liberação? Material?
-  - **Andaime de suporte:** Para QR code detection | Payload Delivery | Melhor sustentação
+  - **Sistema de coleta:** Gancho | Imã
+  - **Andaime de suporte:** Para QR Code Detection | Payload Delivery | Melhor sustentação
 - **Entrega:** Relatório com decisões finais + justificativa técnica
 - **Tempo estimado:** X dias
 - **📌 Decisão recomendada:** 1 câmera downward + suporte rotativo (gimbal básico) = bom custo-benefício
@@ -111,7 +111,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Visão Computacional
-**Responsáveis:** Marcos 
+**Responsáveis:** Marcos | Bruno | William
 
 #### ✅ Tarefa 1.7 - Setup da câmera (calibração físico)
 - **O quê:** Montar e testar câmera no drone
@@ -156,7 +156,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 **Objetivo:** Comunicação **bidirecional** Pixhawk ↔ Raspberry Pi funcional
 
 ### Eletrônica
-**Responsáveis:** Humberto 
+**Responsáveis:** Humberto | Aspira | Wel
 
 #### ✅ Tarefa 2.1 - Conexão UART Pixhawk ↔ Raspberry Pi 5
 - **O quê:** Estabelecer link MAVLink via UART
@@ -191,7 +191,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Mecânica
-**Responsáveis:** Ângelo / Luiz
+**Responsáveis:** Ângelo | Matheus
 
 #### ✅ Tarefa 2.3 - Suporte estrutural para câmera (execução)
 - **O quê:** Implementar o design da Tarefa 1.4
@@ -218,7 +218,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Visão Computacional
-**Responsáveis:** Marcos 
+**Responsáveis:** Marcos | Bruno | William
 
 #### ✅ Tarefa 2.5 - Setup básico ROS2 node
 - **O quê:** Criar nó que publica frames de câmera como tópico ROS2
@@ -262,7 +262,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 **Objetivo:** Detecção de objetos (QR codes, heliponto) + navegação com LiDAR
 
 ### Eletrônica
-**Responsáveis:** Humberto 
+**Responsáveis:** Humberto | Wel | Aspira
 
 #### ✅ Tarefa 3.1 - Integração do Intel RealSense D435i (LiDAR)
 - **O quê:** Montar sensor de profundidade + IMU integrado
@@ -292,7 +292,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Mecânica
-**Responsáveis:** Ângelo / Luiz
+**Responsáveis:** Ângelo | Matheus
 
 #### ✅ Tarefa 3.3 - Suporte estrutural para LiDAR
 - **O quê:** Montar RealSense em posição frontal (melhor FoV para detecção)
@@ -318,7 +318,7 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ---
 
 ### Visão Computacional
-**Responsáveis:** Marcos 
+**Responsáveis:** Marcos | Bruno | William
 
 #### ✅ Tarefa 3.5 - Pipeline YOLO para detecção de QR codes
 - **O quê:** Identificar QR codes em imagens aéreas
@@ -534,5 +534,5 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 
 ---
 
-**Última atualização:** XX-XX-2026  
+**Última atualização:** 25-06-2026  
 
