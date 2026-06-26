@@ -34,7 +34,12 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 **Objetivo:** Drone 100% funcional em RC + hardware eletrônico pronto para Fase 2
 
 ### Eletrônica
-**Responsáveis:** Humberto | Wel | Aspira 
+**Responsáveis:** Humberto | Wel | Aspira
+
+#### ✅ Tarefas Iniciais
+- **ArduPilot → PX4 | *Mission Planner → QGroundControl***
+- **Análise estrutural eletrônica → *rearranjo de fios |  rearranjo de ESCs***
+- **Recalibração geral do Drone no *QGroundControl***
 
 #### ✅ Tarefa 1.1 - Calibração completa do Pixhawk
 - **O quê:** Verificar e confirmar calibração do acelerômetro, giroscópio e bússola
@@ -72,6 +77,15 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 
 ### Mecânica
 **Responsáveis:** Ângelo | Matheus
+
+#### ✅ Tarefas Iniciais
+- **Remodelar suporte Pixhawk e reimprimir (*adaptar modelo atual que já está no Onshape*)**
+- **Modelar suporte (andaime) para:**
+	- *Raspberry PI 5*
+	- *GPS*
+	- *Receptor*
+- **Analisar modelo principal do Drone e entender como editar (*modelo está no Onshape*)**
+
 
 #### ✅ Tarefa 1.4 - Análise estrutural completa
 - **O quê:** Inspeção e definição final do layout
@@ -112,6 +126,12 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 
 ### Visão Computacional
 **Responsáveis:** Marcos | Bruno | William
+
+#### ✅ Tarefas Iniciais
+- **Leitura de QRCodes + Código de Barras**
+- **Leitura de Helipontos → *imprimir imagem colorida ou achar dataset***
+- **Pré-treinamento modelo YOLO → *YOLOv9 | YOLOE***
+- **Preparar pós-telemetria Pixhawk-Raspberry → *instalar Linux Ubuntu Server 24.04 LTS | instalar ROS2 | testar protocolo MAVROS***
 
 #### ✅ Tarefa 1.7 - Setup da câmera (calibração físico)
 - **O quê:** Montar e testar câmera no drone
