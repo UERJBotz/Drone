@@ -36,23 +36,18 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 ### Eletrônica
 **Responsáveis:** Humberto | Wel | Aspira
 
-#### ✅ Tarefas Iniciais
-- **ArduPilot → PX4 | *Mission Planner → QGroundControl***
-- **Análise estrutural eletrônica → *rearranjo de fios |  rearranjo de ESCs***
-- **Recalibração geral do Drone no *QGroundControl***
-
 #### ✅ Tarefa 1.1 - Calibração completa do Pixhawk
 - **O quê:** Verificar e confirmar calibração do acelerômetro, giroscópio e bússola
 - **Como:** 
   - Abrir Mission Planner
-  - Conectar via USB-TTL (UART)
+  - Conectar via USB-TTL (UART)padrão
   - Menu `Initial Setup` → `Mandatory Hardware`
   - Recalibrar cada eixo se necessário
   - Documentar valores (screenshot)
 - **Produto:** Relatório de calibração com valores finais
 - **Tempo estimado:** X dias
 
-#### ✅ Tarefa 1.2 - Implementar Kill Switch padrão
+#### ✅ Tarefa 1.2 - Implementar Kill Switch 
 - **O quê:** Instalar um botão de emergência (padrão competição CBR)
 - **Como:**
   - Opcão A: Adaptador para bateria (mais simples) - recomendado
@@ -77,15 +72,6 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 
 ### Mecânica
 **Responsáveis:** Ângelo | Matheus
-
-#### ✅ Tarefas Iniciais
-- **Remodelar suporte Pixhawk e reimprimir (*adaptar modelo atual que já está no Onshape*)**
-- **Modelar suporte (andaime) para:**
-	- *Raspberry PI 5*
-	- *GPS*
-	- *Receptor*
-- **Analisar modelo principal do Drone e entender como editar (*modelo está no Onshape*)**
-
 
 #### ✅ Tarefa 1.4 - Análise estrutural completa
 - **O quê:** Inspeção e definição final do layout
@@ -126,12 +112,6 @@ O drone está **parcialmente pronto em RC**. Os próximos passos integram a stac
 
 ### Visão Computacional
 **Responsáveis:** Marcos | Bruno | William
-
-#### ✅ Tarefas Iniciais
-- **Leitura de QRCodes + Código de Barras**
-- **Leitura de Helipontos → *imprimir imagem colorida ou achar dataset***
-- **Pré-treinamento modelo YOLO → *YOLOv9 | YOLOE***
-- **Preparar pós-telemetria Pixhawk-Raspberry → *instalar Linux Ubuntu Server 24.04 LTS | instalar ROS2 | testar protocolo MAVROS***
 
 #### ✅ Tarefa 1.7 - Setup da câmera (calibração físico)
 - **O quê:** Montar e testar câmera no drone
